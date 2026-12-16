@@ -34,5 +34,6 @@ Practice problem-solving.
 Become a skilled software developer.
 
 📩Connect With Me
-GitHub: My GitHub Profile
+GitHub: https://github.com/snikithamarneni
+
 Email:snikithamarneni@gmail.com
